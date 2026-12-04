@@ -23,4 +23,6 @@ PRODUCT_COPY_FILES += \
     $(VENDOR_ADVAN_X1_PATH)/proprietary/vendor/firmware/soc2_2_ram_wifi_1e_1_hdr.bin:$(TARGET_COPY_OUT_VENDOR)/firmware/soc2_2_ram_wifi_1e_1_hdr.bin \
     $(VENDOR_ADVAN_X1_PATH)/proprietary/vendor/firmware/wifi.cfg:$(TARGET_COPY_OUT_VENDOR)/firmware/wifi.cfg \
     $(VENDOR_ADVAN_X1_PATH)/proprietary/vendor/lib/optee_armtz/4d573443-6a56-4272-ac6f-2425af9ef9bb.ta:$(TARGET_COPY_OUT_VENDOR)/lib/optee_armtz/4d573443-6a56-4272-ac6f-2425af9ef9bb.ta \
-    $(VENDOR_ADVAN_X1_PATH)/proprietary/vendor/lib/optee_armtz/dba51a17-0563-11e7-93b1-6fa7b0071a51.ta:$(TARGET_COPY_OUT_VENDOR)/lib/optee_armtz/dba51a17-0563-11e7-93b1-6fa7b0071a51.ta
+    $(VENDOR_ADVAN_X1_PATH)/proprietary/vendor/lib/optee_armtz/4d573443-6a56-4272-ac6f-2425af9ef9bb.ta:$(TARGET_COPY_OUT_RECOVERY)/root/vendor/lib/optee_armtz/4d573443-6a56-4272-ac6f-2425af9ef9bb.ta \
+    $(VENDOR_ADVAN_X1_PATH)/proprietary/vendor/lib/optee_armtz/dba51a17-0563-11e7-93b1-6fa7b0071a51.ta:$(TARGET_COPY_OUT_VENDOR)/lib/optee_armtz/dba51a17-0563-11e7-93b1-6fa7b0071a51.ta \
+    $(VENDOR_ADVAN_X1_PATH)/proprietary/vendor/lib/optee_armtz/dba51a17-0563-11e7-93b1-6fa7b0071a51.ta:$(TARGET_COPY_OUT_RECOVERY)/root/vendor/lib/optee_armtz/dba51a17-0563-11e7-93b1-6fa7b0071a51.ta
